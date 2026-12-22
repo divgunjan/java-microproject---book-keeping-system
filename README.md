@@ -4,7 +4,7 @@ A Java console app for reporting and managing campus lost-and-found items.
 
 ## Architecture
 
-![Campus Lost and Found architecture](architecture.svg)
+![Campus Lost and Found architecture](src/architecture.svg)
 
 ## Run
 
