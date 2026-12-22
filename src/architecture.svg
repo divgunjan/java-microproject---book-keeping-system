@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="740" viewBox="0 0 980 740" role="img" aria-labelledby="title description">
+  <title id="title">Campus Lost and Found architecture</title>
+  <desc id="description">A hand-drawn style architecture diagram showing Item subclasses, the item register, file handler, and main menu.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#dedede" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .line { fill: none; stroke: #dedede; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .box { fill: none; stroke: #dedede; stroke-width: 2.2; }
+      .label { fill: #dedede; font-family: "Segoe UI", Arial, sans-serif; font-size: 17px; text-anchor: middle; }
+      .small { fill: #dedede; font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; text-anchor: middle; }
+      .title { fill: #dedede; font-family: "Segoe UI", Arial, sans-serif; font-size: 24px; font-weight: 600; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="980" height="740" fill="#222"/>
+
+  <!-- Item inheritance and state -->
+  <rect class="box" x="65" y="168" width="75" height="125" rx="17"/>
+  <text class="label" x="102" y="218"><tspan x="102">Item</tspan><tspan x="102" dy="22">abstract</tspan></text>
+  <path class="line" d="M141 230 C174 230 207 230 237 230" marker-end="url(#arrow)"/>
+  <path class="box" d="M299 176 L360 231 L299 286 L238 231 Z"/>
+  <text class="label" x="299" y="228"><tspan x="299">ITEM</tspan><tspan x="299" dy="22">STATE</tspan></text>
+  <path class="line" d="M359 231 C379 231 385 222 385 197 L385 155 C385 134 398 120 422 120"/>
+  <rect class="box" x="422" y="120" width="62" height="80" rx="17"/>
+  <text class="label" x="453" y="151"><tspan x="453">item</tspan><tspan x="453" dy="22">found</tspan></text>
+  <path class="line" d="M359 231 C379 231 385 244 385 265 L385 303 C385 322 403 318 433 318"/>
+  <rect class="box" x="433" y="278" width="62" height="80" rx="17"/>
+  <text class="label" x="464" y="309"><tspan x="464">item</tspan><tspan x="464" dy="22">lost</tspan></text>
+
+  <!-- Item register -->
+  <rect class="box" x="581" y="28" width="277" height="125" rx="28"/>
+  <rect class="box" x="599" y="39" width="247" height="32" rx="10"/>
+  <text class="label" x="722" y="62">Item register</text>
+  <text class="small" x="722" y="98"><tspan x="722">ArrayList&lt;T&gt;</tspan><tspan x="722" dy="20">HashMap&lt;String, T&gt;</tspan><tspan x="722" dy="20">HashSet&lt;String&gt;</tspan></text>
+  <path class="line" d="M720 155 L720 226" marker-end="url(#arrow)"/>
+  <text class="small" x="766" y="194">manages</text>
+  <rect class="box" x="681" y="228" width="90" height="54" rx="12"/>
+  <text class="small" x="726" y="261">item</text>
+
+  <!-- File handler -->
+  <rect class="box" x="426" y="380" width="285" height="153" rx="28"/>
+  <text class="title" x="568" y="416">FileHandler</text>
+  <rect class="box" x="437" y="424" width="259" height="49" rx="13"/>
+  <text class="label" x="566" y="455">saveReports()</text>
+  <rect class="box" x="437" y="475" width="259" height="49" rx="13"/>
+  <text class="label" x="566" y="506">loadReports()</text>
+
+  <!-- Main -->
+  <rect class="box" x="432" y="562" width="279" height="160" rx="28"/>
+  <text class="title" x="572" y="596">Main</text>
+  <rect class="box" x="440" y="602" width="261" height="49" rx="13"/>
+  <text class="label" x="570" y="633">main()</text>
+  <rect class="box" x="440" y="654" width="261" height="49" rx="13"/>
+  <text class="label" x="570" y="685">displayMenu()</text>
+
+  <!-- Application and file interaction -->
+  <path class="line" d="M309 439 L421 439" marker-end="url(#arrow)"/>
+  <path class="line" d="M309 439 L309 638 L429 638" marker-end="url(#arrow)"/>
+  <text class="small" x="226" y="510"><tspan x="226">File operations</tspan><tspan x="226" dy="21">and application</tspan><tspan x="226" dy="21">interaction</tspan></text>
+</svg>
